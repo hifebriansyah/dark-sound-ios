@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0c10">
+<title>Gelap</title>
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <section id="home" hidden>
+    <h1>Gelap</h1>
+    <p class="lead">Ten ghosts breathe around you in the dark. Can your earphones tell you where they are?</p>
+    <p id="message" role="status"></p>
+    <ol>
+      <li>Put on earphones, left and right the correct way. Wired is best.</li>
+      <li>Stand where you can turn around safely. Stay on that spot.</li>
+      <li>Hold the phone against your chest and close your eyes.</li>
+      <li>Turn your whole body until the breathing is in front of you. Then hold still for three ticks.</li>
+    </ol>
+    <div id="ears">
+      <span class="ear left" aria-hidden="true">L</span>
+      <button id="check" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+        Check earphones</button>
+      <span class="ear right" aria-hidden="true">R</span>
+    </div>
+    <p id="heard" role="status"></p>
+    <fieldset>
+      <legend>Sound</legend>
+      <label><input type="radio" name="mode" value="hints" checked><span><b>With hints</b> Muffled behind you, a heartbeat in front</span></label>
+      <label><input type="radio" name="mode" value="pure"><span><b>Without hints</b> Only 3D sound, much harder</span></label>
+    </fieldset>
+    <button id="start" type="button" class="main">Start</button>
+    <p id="last"></p>
+  </section>
+
+  <section id="dark" hidden>
+    <p id="say" role="status"></p>
+    <p class="hold">Hold a finger here to stop</p>
+  </section>
+
+  <section id="result" hidden>
+    <p class="lead">You found</p>
+    <h2 id="score"></h2>
+    <p id="verdict"></p>
+    <svg id="ring" viewBox="0 -14 200 228" role="img" aria-label="Where the ghosts were when you stopped turning. The top is in front of you.">
+      <path class="zone" d="M100 100 L62 18.4 A90 90 0 0 1 138 18.4 Z"/>
+      <circle class="edge" cx="100" cy="100" r="90"/>
+      <text x="100" y="3">Front</text><text x="100" y="207">Behind</text>
+      <path class="you" d="M100 92 L106 108 L100 104 L94 108 Z"/>
+      <g id="dots"></g>
+    </svg>
+    <p class="small">Each dot is a ghost, seen from you, when you stopped turning. Dots in the bright part were found.</p>
+    <p id="detail"></p>
+    <button id="again" type="button" class="main">Again</button>
+    <button id="back" type="button">Back</button>
+  </section>
+</main>
+<script>window.GELAP_APP = !!(window.GelapShell || (window.webkit && webkit.messageHandlers && webkit.messageHandlers.gelap));</script>
+<script src="js/hunt.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/turn.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
