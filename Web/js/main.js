@@ -1,6 +1,6 @@
 (function () {
   const { Hunt, RULES } = Hunting, $ = id => document.getElementById(id);
-  const shell = window.GelapShell, ios = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.gelap;
+  const shell = window.DarkSoundShell, ios = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.darkSound;
   let ctx = null, out = null, run = null;
 
   // --- the phone ---
@@ -36,7 +36,7 @@
     scrollTo(0, 0);
   }
   const hints = () => document.querySelector('input[name=mode]:checked').value === 'hints';
-  function saved() { try { return JSON.parse(localStorage.getItem('gelap')) || {}; } catch { return {}; } }
+  function saved() { try { return JSON.parse(localStorage.getItem('dark-sound')) || {}; } catch { return {}; } }
   function home(message = '') {
     const s = saved(), part = (k, name) => s[k] === undefined ? '' : `${name}: ${s[k]} of ${RULES.count}`;
     $('last').textContent = [part('hints', 'Last with hints'), part('pure', 'Last without hints')].filter(Boolean).join(' · ');
@@ -78,7 +78,7 @@
       await new Promise(r => setTimeout(r, 1000));
     }
     if (run !== mine) return;
-    if (!Turn.sensor && !matchMedia('(any-pointer: fine)').matches) return stop(isSecureContext || window.GELAP_APP
+    if (!Turn.sensor && !matchMedia('(any-pointer: fine)').matches) return stop(isSecureContext || window.DARK_SOUND_APP
       ? 'This phone does not say when it turns, so the test cannot work here.'
       : 'Browsers share the phone\'s movement only with https pages. Use the app, or open this page with https.');
     $('say').textContent = Turn.sensor ? '' : 'Turn with the left and right arrow keys.';
@@ -114,7 +114,7 @@
     const { hunt } = run, how = run.hints;
     setTimeout((c, o) => Sound.sign(c, o, 'done'), 900, ctx, out);
     close();
-    try { localStorage.setItem('gelap', JSON.stringify({ ...saved(), [how ? 'hints' : 'pure']: hunt.score })); } catch { /* not saved */ }
+    try { localStorage.setItem('dark-sound', JSON.stringify({ ...saved(), [how ? 'hints' : 'pure']: hunt.score })); } catch { /* not saved */ }
     const late = hunt.results.filter(r => r.late).length, times = n => n === 1 ? 'once' : `${n} times`;
     $('score').textContent = `${hunt.score} of ${RULES.count}`;
     $('verdict').textContent = hunt.score >= 8 ? 'It works with these earphones.'

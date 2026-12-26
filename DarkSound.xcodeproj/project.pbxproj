@@ -5,14 +5,14 @@
 	};
 	objectVersion = 77;
 	objects = {
-		A5FAF05AA0AF1AAE8D2BFC94 /* Gelap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Gelap.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		E67027FE391A8EE68A0F722A /* Gelap */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Gelap; sourceTree = "<group>"; };
+		A5FAF05AA0AF1AAE8D2BFC94 /* DarkSound.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DarkSound.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E67027FE391A8EE68A0F722A /* DarkSound */ = {isa = PBXFileSystemSynchronizedRootGroup; path = DarkSound; sourceTree = "<group>"; };
 		8AA3645F2EBBE30FE852C405 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		DF07F068950CB57F40A699EA = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		AA11000000000000000000A1 /* Web */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Web; sourceTree = "<group>"; };
 		AA11000000000000000000A2 = {isa = PBXBuildFile; fileRef = AA11000000000000000000A1; };
 		1D8B82D030C3239E4A08118C = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (AA11000000000000000000A2, ); runOnlyForDeploymentPostprocessing = 0; };
-		C22D1561E5C1E9F501DEE204 /* Gelap */ = {isa = PBXNativeTarget; buildConfigurationList = C887E6AF3F5044DB27CB9457; buildPhases = (8AA3645F2EBBE30FE852C405, DF07F068950CB57F40A699EA, 1D8B82D030C3239E4A08118C, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (E67027FE391A8EE68A0F722A, ); name = Gelap; productName = Gelap; productReference = A5FAF05AA0AF1AAE8D2BFC94; productType = "com.apple.product-type.application"; };
+		C22D1561E5C1E9F501DEE204 /* DarkSound */ = {isa = PBXNativeTarget; buildConfigurationList = C887E6AF3F5044DB27CB9457; buildPhases = (8AA3645F2EBBE30FE852C405, DF07F068950CB57F40A699EA, 1D8B82D030C3239E4A08118C, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (E67027FE391A8EE68A0F722A, ); name = DarkSound; productName = DarkSound; productReference = A5FAF05AA0AF1AAE8D2BFC94; productType = "com.apple.product-type.application"; };
 		DC07DCDD701CC8E8817A4056 = {isa = PBXGroup; children = (A5FAF05AA0AF1AAE8D2BFC94, ); name = Products; sourceTree = "<group>"; };
 		2D3FDF18CE1ABC3AC7D390BA = {isa = PBXGroup; children = (E67027FE391A8EE68A0F722A, AA11000000000000000000A1, DC07DCDD701CC8E8817A4056, ); sourceTree = "<group>"; };
 		C75818E470AE9F6D5E14F263 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1620; }; buildConfigurationList = 89EAE3B04E0F751A37ED7149; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, id, Base, ); mainGroup = 2D3FDF18CE1ABC3AC7D390BA; minimizedProjectReferenceProxies = 1; preferredProjectObjectVersion = 77; productRefGroup = DC07DCDD701CC8E8817A4056; projectDirPath = ""; projectRoot = ""; targets = (C22D1561E5C1E9F501DEE204, ); };
@@ -58,10 +58,10 @@
 		89EAE3B04E0F751A37ED7149 = {isa = XCConfigurationList; buildConfigurations = (8D542BA17C526806FEBC32FC, CDA92A0080DC1AAEC76E92F0, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 		56152700F087DC5475024D6A /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
 			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-			PRODUCT_BUNDLE_IDENTIFIER = id.situs.gelap;
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.darksound;
 			PRODUCT_NAME = "$(TARGET_NAME)";
 			LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
-			INFOPLIST_KEY_CFBundleDisplayName = "Gelap";
+			INFOPLIST_KEY_CFBundleDisplayName = "Dark Sound";
 			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 			INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
@@ -71,10 +71,10 @@
 		}; name = Debug; };
 		9A4C4939CE80F33D1D2788F2 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
 			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-			PRODUCT_BUNDLE_IDENTIFIER = id.situs.gelap;
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.darksound;
 			PRODUCT_NAME = "$(TARGET_NAME)";
 			LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
-			INFOPLIST_KEY_CFBundleDisplayName = "Gelap";
+			INFOPLIST_KEY_CFBundleDisplayName = "Dark Sound";
 			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 			INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;

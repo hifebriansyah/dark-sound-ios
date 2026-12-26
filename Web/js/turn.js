@@ -1,11 +1,11 @@
 // Which way you face, in degrees, growing to the right.
-// In the apps the phone's own code counts the turning and calls gelapTurn(). In a browser we count it here. On a computer the arrow keys turn you.
+// In the apps the phone's own code counts the turning and calls darkSoundTurn(). In a browser we count it here. On a computer the arrow keys turn you.
 (function (root) {
   const { attitude, turnBetween } = root.Hunting;
   const Turn = { heading: 0, sensor: false };
   let last = null, key = 0, keyAt = 0;
 
-  root.gelapTurn = heading => { Turn.sensor = true; Turn.heading = heading; };
+  root.darkSoundTurn = heading => { Turn.sensor = true; Turn.heading = heading; };
 
   function moved(e) {
     if (e.alpha === null || e.beta === null || e.gamma === null) return;
@@ -20,7 +20,7 @@
     Turn.sensor = false;
     last = null;
     key = 0;
-    if (root.GELAP_APP) return true;
+    if (root.DARK_SOUND_APP) return true;
     const E = root.DeviceOrientationEvent;
     if (E && E.requestPermission) {
       try { if (await E.requestPermission() !== 'granted') return false; } catch { return false; }

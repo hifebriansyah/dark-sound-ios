@@ -4,7 +4,7 @@ import SwiftUI
 import WebKit
 
 @main
-struct GelapApp: App {
+struct DarkSoundApp: App {
     var body: some Scene {
         WindowGroup {
             Page().ignoresSafeArea().statusBarHidden().persistentSystemOverlays(.hidden).preferredColorScheme(.dark)
@@ -26,7 +26,7 @@ final class PageController: UIViewController, WKNavigationDelegate {
 
     override func loadView() {
         let config = WKWebViewConfiguration()
-        config.userContentController.add(Ear(self), name: "gelap")
+        config.userContentController.add(Ear(self), name: "darkSound")
         config.mediaTypesRequiringUserActionForPlayback = []
         web = WKWebView(frame: .zero, configuration: config)
         web.navigationDelegate = self
@@ -67,7 +67,7 @@ final class PageController: UIViewController, WKNavigationDelegate {
             let right = r.x * g.x + r.y * g.y + r.z * g.z // radians a second
             if let last { heading += right * 180 / .pi * min(0.2, data.timestamp - last) }
             last = data.timestamp
-            web.evaluateJavaScript(String(format: "window.gelapTurn && gelapTurn(%.2f)", locale: Locale(identifier: "en_US_POSIX"), heading))
+            web.evaluateJavaScript(String(format: "window.darkSoundTurn && darkSoundTurn(%.2f)", locale: Locale(identifier: "en_US_POSIX"), heading))
         }
     }
 
